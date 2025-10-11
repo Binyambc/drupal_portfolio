@@ -241,6 +241,15 @@ parameters:
   # The maximum number of entities stored in memory. Lowering this number can
   # reduce the amount of memory used in long-running processes like migrations,
   # however will also increase requests to the database or entity cache backend.
+
+  enabled: true
+  allowedHeaders: ['*']
+  allowedMethods: ['*']
+  allowedOrigins: ['*']
+  exposedHeaders: false
+  maxAge: false
+  supportsCredentials: false
+  
   entity.memory_cache.slots: 1000
 
   queue.config:
